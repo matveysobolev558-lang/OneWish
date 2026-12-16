@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ru" class="gold">
 <head>
-<meta charset="utf-8"><link rel="preconnect" href="https://firestore.googleapis.com"><link rel="preconnect" href="https://identitytoolkit.googleapis.com"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#060818"><link rel="apple-touch-icon" href="icon-192.png">
+<meta charset="utf-8"><link rel="preconnect" href="https://firestore.googleapis.com"><link rel="preconnect" href="https://identitytoolkit.googleapis.com"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#090e1b"><link rel="apple-touch-icon" href="icon-192.png">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>OneWish</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -306,6 +306,7 @@ nav button.ad.on::after{display:none}
 @media (prefers-reduced-motion:reduce){html::before,.bm::before,.panel::before,nav button.ad i{animation:none}}
 </style><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Golos+Text:wght@400;500;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap">
+<link rel="stylesheet" href="onewish.css">
 </head>
 <body>
 <div id="boot" aria-hidden="true"><div id="bglow"></div><div id="bst"><svg id="bsv" viewBox="0 0 200 200"><g id="bsh"><path d="M100.0 46.0 L116.2 83.7 L157.1 87.5 L126.2 114.5 L135.3 154.5 L100.0 133.6 L64.7 154.5 L73.8 114.5 L42.9 87.5 L83.8 83.7Z" fill="#ff6bd6" stroke="#ff6bd6" stroke-width="13" stroke-linejoin="round"/></g><path d="M100.0 46.0 L116.2 83.7 L157.1 87.5 L126.2 114.5 L135.3 154.5 L100.0 133.6 L64.7 154.5 L73.8 114.5 L42.9 87.5 L83.8 83.7Z" fill="#1b1445" stroke="#1b1445" stroke-width="22" stroke-linejoin="round"/><path d="M100.0 46.0 L116.2 83.7 L157.1 87.5 L126.2 114.5 L135.3 154.5 L100.0 133.6 L64.7 154.5 L73.8 114.5 L42.9 87.5 L83.8 83.7Z" fill="#ffd479" stroke="#ffd479" stroke-width="9" stroke-linejoin="round"/><path d="M100 106 L100.0 46.0 L116.2 83.7 Z M100 106 L157.1 87.5 L126.2 114.5 Z M100 106 L135.3 154.5 L100.0 133.6 Z M100 106 L64.7 154.5 L73.8 114.5 Z M100 106 L42.9 87.5 L83.8 83.7 Z" fill="#f4b040"/><path d="M100 54 L91 83 L99 86Z" fill="#fff4c8" opacity=".8"/></svg><div id="bsp"><i style="--a:18deg;--d:96px;--s:5px;--t:0.55s"></i><i style="--a:63deg;--d:118px;--s:7px;--t:0.58s"></i><i style="--a:108deg;--d:140px;--s:9px;--t:0.61s"></i><i style="--a:153deg;--d:96px;--s:5px;--t:0.64s"></i><i style="--a:198deg;--d:118px;--s:7px;--t:0.67s"></i><i style="--a:243deg;--d:140px;--s:9px;--t:0.70s"></i><i style="--a:288deg;--d:96px;--s:5px;--t:0.73s"></i><i style="--a:333deg;--d:118px;--s:7px;--t:0.76s"></i></div></div><div id="bwm">OneWish</div></div>
@@ -314,10 +315,10 @@ if(!sa){b.remove();return}document.documentElement.classList.add("bt");var t0=Da
 function go(){if(gone)return;gone=1;b.classList.add("out");setTimeout(function(){b.remove();document.documentElement.classList.remove("bt")},520)}
 function chk(){var w=1700-(Date.now()-t0);setTimeout(go,Math.max(0,w))}
 if(document.readyState==="complete")chk();else window.addEventListener("load",chk);setTimeout(go,4200)})()</script>
-<section id="hero" hidden><div class="stick"><div id="nb"></div><canvas id="fx"></canvas><div id="vg"></div><div id="bf"></div><div class="bt" id="b0"><h2>OneWish</h2><p>Желания близких в одном месте</p></div><div class="bt" id="b1"><div class="eb">01</div><h3>Один вишлист для всех, кого вы любите</h3><p>Добавьте желание за один шаг: ссылку или название. Категорию определим автоматически.</p></div><div class="bt" id="b2"><div class="eb">02</div><h3>Связка по коду</h3><p>Близкие видят ваши желания, а вы их. Подарок можно забронировать, и дубли исключены.</p></div><div class="bt" id="b3"><div class="eb">03</div><h3>От желания к покупке</h3><p>У каждого желания кнопки поиска в Wildberries, Ozon и Яндекс Маркете. Список открывается по ссылке без установки.</p><button class="btn" id="cta" onclick="document.getElementById('app').scrollIntoView({behavior:'smooth'})">Загадать желание</button></div><div id="hint">Листайте<i></i></div></div></section>
-<div id="app"></div>
-<nav id="nv" hidden><div id="nav"></div></nav>
-<div id="toast"></div>
+<section id="hero" hidden><div class="stick"><a class="ow-skip" href="#app">Открыть вишлист</a><div id="nb"></div><canvas id="fx"></canvas><div id="vg"></div><div id="bf"></div><div class="bt" id="b0"><h2>OneWish</h2><p>Желания близких в одном месте</p></div><div class="bt" id="b1"><div class="eb">01</div><h3>Один вишлист для всех, кого вы любите</h3><p>Добавьте желание за один шаг: ссылку или название. Категорию определим автоматически.</p></div><div class="bt" id="b2"><div class="eb">02</div><h3>Связка по коду</h3><p>Близкие видят ваши желания, а вы их. Подарок можно забронировать, и дубли исключены.</p></div><div class="bt" id="b3"><div class="eb">03</div><h3>От желания к покупке</h3><p>У каждого желания кнопки поиска в Wildberries, Ozon и Яндекс Маркете. Список открывается по ссылке без установки.</p><button class="btn" id="cta" onclick="document.getElementById('app').scrollIntoView({behavior:'smooth'})">Загадать желание</button></div><div id="hint">Листайте<i></i></div></div></section>
+<main id="app" tabindex="-1"></main>
+<nav id="nv" aria-label="Разделы OneWish" hidden><div id="nav"></div></nav>
+<div id="toast" role="status" aria-live="polite"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
 var MEM={};
@@ -2508,5 +2509,6 @@ document.addEventListener("click",function(e){var b=e.target.closest&&e.target.c
  var m=(b.getAttribute("onclick")||"").match(/setTab\('(\w+)'\)/);if(!m)return;e.preventDefault();e.stopImmediatePropagation();document.startViewTransition(function(){_T12(m[1])})},true);
 window.__boot();
 </script>
+<script src="onewish.js"></script>
 </body>
 </html>
